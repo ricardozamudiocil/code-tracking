@@ -33,6 +33,39 @@
         "c:\\Workspace\\CILReports\\src\\main\\java\\cil\\web\\jasper\\constants\\if2\\ConstantsJasperIF2Documentation.java"
       ],
       "averageChangeSize": 104
+    },
+    "CILApp": {
+      "totalLinesAdded": 100134,
+      "totalLinesRemoved": 0,
+      "totalActiveTime": 0,
+      "files": {
+        "c:\\Users\\ricardo_zamudio\\AppData\\Local\\Temp\\06da9c05-11e6-4f76-85ba-a8d4ce5ac949_Certificado_Resto2026-11-19_2.backup.gz.949\\Certificado_Resto2026-11-19_2.backup": [
+          {
+            "timestamp": "2026-11-30T12:25:51.048Z",
+            "fileName": "c:\\Users\\ricardo_zamudio\\AppData\\Local\\Temp\\06da9c05-11e6-4f76-85ba-a8d4ce5ac949_Certificado_Resto2026-11-19_2.backup.gz.949\\Certificado_Resto2026-11-19_2.backup",
+            "fileType": ".backup",
+            "linesAdded": 100134,
+            "linesRemoved": 0,
+            "projectName": "CILApp",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "backup"
+          }
+        ]
+      },
+      "languageStats": {
+        "backup": 0
+      },
+      "changeFrequency": {
+        "13": 0
+      },
+      "topFiles": [
+        "c:\\Users\\ricardo_zamudio\\AppData\\Local\\Temp\\06da9c05-11e6-4f76-85ba-a8d4ce5ac949_Certificado_Resto2026-11-19_2.backup.gz.949\\Certificado_Resto2026-11-19_2.backup"
+      ],
+      "averageChangeSize": 100134
     }
   },
   "totalActiveTime": 0,
