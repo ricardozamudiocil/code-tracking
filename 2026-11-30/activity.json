@@ -66,6 +66,53 @@
         "c:\\Users\\ricardo_zamudio\\AppData\\Local\\Temp\\06da9c05-11e6-4f76-85ba-a8d4ce5ac949_Certificado_Resto2026-11-19_2.backup.gz.949\\Certificado_Resto2026-11-19_2.backup"
       ],
       "averageChangeSize": 100134
+    },
+    "InformesDocPath": {
+      "totalLinesAdded": 71,
+      "totalLinesRemoved": 2,
+      "totalActiveTime": 1,
+      "files": {
+        "c:\\Desarrollos\\2026\\Migracion Jasper\\Asesoria\\job_ASE_JUI_12A_prueba.txt": [
+          {
+            "timestamp": "2026-11-30T15:40:07.907Z",
+            "fileName": "c:\\Desarrollos\\2026\\Migracion Jasper\\Asesoria\\job_ASE_JUI_12A_prueba.txt",
+            "fileType": ".txt",
+            "linesAdded": 71,
+            "linesRemoved": 0,
+            "projectName": "InformesDocPath",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "txt"
+          },
+          {
+            "timestamp": "2026-11-30T15:40:09.011Z",
+            "fileName": "c:\\Desarrollos\\2026\\Migracion Jasper\\Asesoria\\job_ASE_JUI_12A_prueba.txt",
+            "fileType": ".txt",
+            "linesAdded": 0,
+            "linesRemoved": 2,
+            "projectName": "InformesDocPath",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "txt"
+          }
+        ]
+      },
+      "languageStats": {
+        "txt": 1
+      },
+      "changeFrequency": {
+        "16": 1
+      },
+      "topFiles": [
+        "c:\\Desarrollos\\2026\\Migracion Jasper\\Asesoria\\job_ASE_JUI_12A_prueba.txt"
+      ],
+      "averageChangeSize": 36.5
     }
   },
   "totalActiveTime": 0,
