@@ -149,7 +149,7 @@
       "averageChangeSize": 690.375
     },
     "Scripts": {
-      "totalLinesAdded": 173,
+      "totalLinesAdded": 1057,
       "totalLinesRemoved": 0,
       "totalActiveTime": 0,
       "files": {
@@ -167,6 +167,22 @@
             },
             "duration": 0,
             "language": "sql"
+          }
+        ],
+        "c:\\Users\\ricardo_zamudio\\Downloads\\IF7_Letters_FI_20261202_110551_1.xml": [
+          {
+            "timestamp": "2026-12-04T11:21:54.042Z",
+            "fileName": "c:\\Users\\ricardo_zamudio\\Downloads\\IF7_Letters_FI_20261202_110551_1.xml",
+            "fileType": ".xml",
+            "linesAdded": 884,
+            "linesRemoved": 0,
+            "projectName": "Scripts",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "xml"
           }
         ]
       },
