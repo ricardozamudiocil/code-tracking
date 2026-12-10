@@ -283,6 +283,53 @@
         "c:\\Workspace\\CILWebCustomerComunication\\src\\main\\java\\cil\\web\\cilcustomercom\\CilCustomerComunication.java"
       ],
       "averageChangeSize": 73.2
+    },
+    "CILApp": {
+      "totalLinesAdded": 409,
+      "totalLinesRemoved": 0,
+      "totalActiveTime": 1,
+      "files": {
+        "b:\\DSI\\Desarrollo\\2024\\Proyectos\\DocumentosDocpathV4\\2026\\Cobros\\RV__Cartas_en_Jasper (carpeta enviada por mail)\\Ejemplos\\INSERT_dot_cuerpos_PT_completo.sql": [
+          {
+            "timestamp": "2026-12-10T11:55:52.949Z",
+            "fileName": "b:\\DSI\\Desarrollo\\2024\\Proyectos\\DocumentosDocpathV4\\2026\\Cobros\\RV__Cartas_en_Jasper (carpeta enviada por mail)\\Ejemplos\\INSERT_dot_cuerpos_PT_completo.sql",
+            "fileType": ".sql",
+            "linesAdded": 408,
+            "linesRemoved": 0,
+            "projectName": "CILApp",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-10T11:56:14.173Z",
+            "fileName": "b:\\DSI\\Desarrollo\\2024\\Proyectos\\DocumentosDocpathV4\\2026\\Cobros\\RV__Cartas_en_Jasper (carpeta enviada por mail)\\Ejemplos\\INSERT_dot_cuerpos_PT_completo.sql",
+            "fileType": ".sql",
+            "linesAdded": 1,
+            "linesRemoved": 0,
+            "projectName": "CILApp",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "sql"
+          }
+        ]
+      },
+      "languageStats": {
+        "sql": 1
+      },
+      "changeFrequency": {
+        "12": 1
+      },
+      "topFiles": [
+        "b:\\DSI\\Desarrollo\\2024\\Proyectos\\DocumentosDocpathV4\\2026\\Cobros\\RV__Cartas_en_Jasper (carpeta enviada por mail)\\Ejemplos\\INSERT_dot_cuerpos_PT_completo.sql"
+      ],
+      "averageChangeSize": 204.5
     }
   },
   "totalActiveTime": 2,
