@@ -285,9 +285,9 @@
       "averageChangeSize": 73.2
     },
     "CILApp": {
-      "totalLinesAdded": 409,
+      "totalLinesAdded": 1104,
       "totalLinesRemoved": 0,
-      "totalActiveTime": 1,
+      "totalActiveTime": 4,
       "files": {
         "b:\\DSI\\Desarrollo\\2024\\Proyectos\\DocumentosDocpathV4\\2026\\Cobros\\RV__Cartas_en_Jasper (carpeta enviada por mail)\\Ejemplos\\INSERT_dot_cuerpos_PT_completo.sql": [
           {
@@ -316,6 +316,22 @@
               "removed": []
             },
             "duration": 1,
+            "language": "sql"
+          }
+        ],
+        "b:\\DSI\\Desarrollo\\2024\\Proyectos\\DocumentosDocpathV4\\2026\\Cobros\\RV__Cartas_en_Jasper (carpeta enviada por mail)\\Ejemplos\\INSERT_dot_metadatos_PT_completo.sql": [
+          {
+            "timestamp": "2026-12-10T11:58:26.524Z",
+            "fileName": "b:\\DSI\\Desarrollo\\2024\\Proyectos\\DocumentosDocpathV4\\2026\\Cobros\\RV__Cartas_en_Jasper (carpeta enviada por mail)\\Ejemplos\\INSERT_dot_metadatos_PT_completo.sql",
+            "fileType": ".sql",
+            "linesAdded": 695,
+            "linesRemoved": 0,
+            "projectName": "CILApp",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 3,
             "language": "sql"
           }
         ]
