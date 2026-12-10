@@ -286,7 +286,7 @@
     },
     "CILApp": {
       "totalLinesAdded": 3810,
-      "totalLinesRemoved": 10,
+      "totalLinesRemoved": 12,
       "totalActiveTime": 5,
       "files": {
         "b:\\DSI\\Desarrollo\\2024\\Proyectos\\DocumentosDocpathV4\\2026\\Cobros\\RV__Cartas_en_Jasper (carpeta enviada por mail)\\Ejemplos\\INSERT_dot_cuerpos_PT_completo.sql": [
@@ -342,6 +342,20 @@
             "fileType": ".sql",
             "linesAdded": 1356,
             "linesRemoved": 0,
+            "projectName": "CILApp",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-10T14:32:37.136Z",
+            "fileName": "c:\\Desarrollos\\2026\\Migracion Jasper\\Cobros\\RV__Cartas_en_Jasper\\Ejemplos\\SETUP_cobros_PT_pruexp.sql",
+            "fileType": ".sql",
+            "linesAdded": 0,
+            "linesRemoved": 2,
             "projectName": "CILApp",
             "content": {
               "added": [],
