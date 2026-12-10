@@ -67,6 +67,102 @@
         "c:\\Workspace\\CILReports\\src\\main\\java\\cil\\web\\jasper\\util\\cobros\\JasperCobrosUtil.java"
       ],
       "averageChangeSize": 91.66666666666667
+    },
+    "CILWebCustomerComunication": {
+      "totalLinesAdded": 364,
+      "totalLinesRemoved": 2,
+      "totalActiveTime": 5,
+      "files": {
+        "c:\\Workspace\\CILWebCustomerComunication\\src\\main\\java\\cil\\web\\cilcustomercom\\application\\service\\impl\\ModuleServiceImpl.java": [
+          {
+            "timestamp": "2026-12-10T11:27:48.040Z",
+            "fileName": "c:\\Workspace\\CILWebCustomerComunication\\src\\main\\java\\cil\\web\\cilcustomercom\\application\\service\\impl\\ModuleServiceImpl.java",
+            "fileType": ".java",
+            "linesAdded": 64,
+            "linesRemoved": 0,
+            "projectName": "CILWebCustomerComunication",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "java"
+          },
+          {
+            "timestamp": "2026-12-10T11:27:48.851Z",
+            "fileName": "c:\\Workspace\\CILWebCustomerComunication\\src\\main\\java\\cil\\web\\cilcustomercom\\application\\service\\impl\\ModuleServiceImpl.java",
+            "fileType": ".java",
+            "linesAdded": 0,
+            "linesRemoved": 1,
+            "projectName": "CILWebCustomerComunication",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "java"
+          }
+        ],
+        "c:\\Workspace\\CILWebCustomerComunication\\pom.xml": [
+          {
+            "timestamp": "2026-12-10T11:28:05.036Z",
+            "fileName": "c:\\Workspace\\CILWebCustomerComunication\\pom.xml",
+            "fileType": ".xml",
+            "linesAdded": 248,
+            "linesRemoved": 0,
+            "projectName": "CILWebCustomerComunication",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "xml"
+          },
+          {
+            "timestamp": "2026-12-10T11:28:07.270Z",
+            "fileName": "c:\\Workspace\\CILWebCustomerComunication\\pom.xml",
+            "fileType": ".xml",
+            "linesAdded": 0,
+            "linesRemoved": 1,
+            "projectName": "CILWebCustomerComunication",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "xml"
+          }
+        ],
+        "c:\\Workspace\\CILWebCustomerComunication\\src\\main\\java\\cil\\web\\cilcustomercom\\CilCustomerComunication.java": [
+          {
+            "timestamp": "2026-12-10T11:29:14.698Z",
+            "fileName": "c:\\Workspace\\CILWebCustomerComunication\\src\\main\\java\\cil\\web\\cilcustomercom\\CilCustomerComunication.java",
+            "fileType": ".java",
+            "linesAdded": 52,
+            "linesRemoved": 0,
+            "projectName": "CILWebCustomerComunication",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 2,
+            "language": "java"
+          }
+        ]
+      },
+      "languageStats": {
+        "java": 3,
+        "xml": 2
+      },
+      "changeFrequency": {
+        "12": 5
+      },
+      "topFiles": [
+        "c:\\Workspace\\CILWebCustomerComunication\\src\\main\\java\\cil\\web\\cilcustomercom\\application\\service\\impl\\ModuleServiceImpl.java",
+        "c:\\Workspace\\CILWebCustomerComunication\\pom.xml",
+        "c:\\Workspace\\CILWebCustomerComunication\\src\\main\\java\\cil\\web\\cilcustomercom\\CilCustomerComunication.java"
+      ],
+      "averageChangeSize": 73.2
     }
   },
   "totalActiveTime": 2,
