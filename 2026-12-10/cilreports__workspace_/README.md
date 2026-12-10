@@ -4,16 +4,20 @@
 
 | Stat                   | Value                                                             |
 | ---------------------- | ----------------------------------------------------------------- |
-| **Lines Added** (➕)   | 275                                          |
-| **Lines Removed** (➖) | 0                                        |
-| **Net Change** (↕)    | 275                |
+| **Lines Added** (➕)   | 850                                          |
+| **Lines Removed** (➖) | 14                                        |
+| **Net Change** (↕)    | 836                |
 | **Active Time** (⌚)   | 0 minute |
 
 
 ## Modified Files
-- **JasperCobrosRepository.java** (+2, -0)
-- **RecobroSqlQueries.java** (+248, -0)
-- **JasperCobrosUtil.java** (+25, -0)
+- **JasperCobrosRepository.java** (+142, -0)
+- **RecobroSqlQueries.java** (+248, -14)
+- **JasperCobrosUtil.java** (+46, -0)
+- **ReplaceTagServiceImpl.java** (+6, -0)
+- **JasperCobrosService.java** (+2, -0)
+- **JasperCobrosRestController.java** (+13, -0)
+- **JasperCobrosServiceImpl.java** (+393, -0)
 
 ## Visualizations
 
@@ -22,7 +26,7 @@
 ```mermaid
 pie showData
 title Lines changed by file type
-".java" : 275
+".java" : 864
 ```
 
 ### By Hour (Estimated Activity Count)
@@ -30,8 +34,8 @@ title Lines changed by file type
 ```mermaid
 pie showData
 title Coding activity by hour (count of changes)
-"12h" : 3
+"12h" : 10
 ```
 
 
-> **Last Updated:** 12/10/2026, 12:11:34 PM
+> **Last Updated:** 12/10/2026, 12:31:35 PM

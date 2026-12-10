@@ -2,8 +2,8 @@
   "date": "2026-12-10",
   "projects": {
     "CILReports (Workspace)": {
-      "totalLinesAdded": 275,
-      "totalLinesRemoved": 0,
+      "totalLinesAdded": 850,
+      "totalLinesRemoved": 14,
       "totalActiveTime": 0,
       "files": {
         "c:\\Workspace\\CILReports\\src\\main\\java\\cil\\web\\jasper\\repository\\cobros_repository\\JasperCobrosRepository.java": [
@@ -12,6 +12,20 @@
             "fileName": "c:\\Workspace\\CILReports\\src\\main\\java\\cil\\web\\jasper\\repository\\cobros_repository\\JasperCobrosRepository.java",
             "fileType": ".java",
             "linesAdded": 2,
+            "linesRemoved": 0,
+            "projectName": "CILReports (Workspace)",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "java"
+          },
+          {
+            "timestamp": "2026-12-10T11:27:13.228Z",
+            "fileName": "c:\\Workspace\\CILReports\\src\\main\\java\\cil\\web\\jasper\\repository\\cobros_repository\\JasperCobrosRepository.java",
+            "fileType": ".java",
+            "linesAdded": 140,
             "linesRemoved": 0,
             "projectName": "CILReports (Workspace)",
             "content": {
@@ -36,6 +50,20 @@
             },
             "duration": 0,
             "language": "java"
+          },
+          {
+            "timestamp": "2026-12-10T11:27:13.071Z",
+            "fileName": "c:\\Workspace\\CILReports\\src\\main\\java\\cil\\web\\jasper\\repository\\recobro_repository\\queries\\RecobroSqlQueries.java",
+            "fileType": ".java",
+            "linesAdded": 0,
+            "linesRemoved": 14,
+            "projectName": "CILReports (Workspace)",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "java"
           }
         ],
         "c:\\Workspace\\CILReports\\src\\main\\java\\cil\\web\\jasper\\util\\cobros\\JasperCobrosUtil.java": [
@@ -44,6 +72,84 @@
             "fileName": "c:\\Workspace\\CILReports\\src\\main\\java\\cil\\web\\jasper\\util\\cobros\\JasperCobrosUtil.java",
             "fileType": ".java",
             "linesAdded": 25,
+            "linesRemoved": 0,
+            "projectName": "CILReports (Workspace)",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "java"
+          },
+          {
+            "timestamp": "2026-12-10T11:27:13.145Z",
+            "fileName": "c:\\Workspace\\CILReports\\src\\main\\java\\cil\\web\\jasper\\util\\cobros\\JasperCobrosUtil.java",
+            "fileType": ".java",
+            "linesAdded": 21,
+            "linesRemoved": 0,
+            "projectName": "CILReports (Workspace)",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "java"
+          }
+        ],
+        "c:\\Workspace\\CILReports\\src\\main\\java\\cil\\web\\jasper\\service\\replace_tag_service\\impl\\ReplaceTagServiceImpl.java": [
+          {
+            "timestamp": "2026-12-10T11:27:13.297Z",
+            "fileName": "c:\\Workspace\\CILReports\\src\\main\\java\\cil\\web\\jasper\\service\\replace_tag_service\\impl\\ReplaceTagServiceImpl.java",
+            "fileType": ".java",
+            "linesAdded": 6,
+            "linesRemoved": 0,
+            "projectName": "CILReports (Workspace)",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "java"
+          }
+        ],
+        "c:\\Workspace\\CILReports\\src\\main\\java\\cil\\web\\jasper\\service\\cobros\\JasperCobrosService.java": [
+          {
+            "timestamp": "2026-12-10T11:27:12.954Z",
+            "fileName": "c:\\Workspace\\CILReports\\src\\main\\java\\cil\\web\\jasper\\service\\cobros\\JasperCobrosService.java",
+            "fileType": ".java",
+            "linesAdded": 2,
+            "linesRemoved": 0,
+            "projectName": "CILReports (Workspace)",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "java"
+          }
+        ],
+        "c:\\Workspace\\CILReports\\src\\main\\java\\cil\\web\\jasper\\controller\\rest\\cobros\\JasperCobrosRestController.java": [
+          {
+            "timestamp": "2026-12-10T11:27:13.018Z",
+            "fileName": "c:\\Workspace\\CILReports\\src\\main\\java\\cil\\web\\jasper\\controller\\rest\\cobros\\JasperCobrosRestController.java",
+            "fileType": ".java",
+            "linesAdded": 13,
+            "linesRemoved": 0,
+            "projectName": "CILReports (Workspace)",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "java"
+          }
+        ],
+        "c:\\Workspace\\CILReports\\src\\main\\java\\cil\\web\\jasper\\service\\cobros\\impl\\JasperCobrosServiceImpl.java": [
+          {
+            "timestamp": "2026-12-10T11:27:12.813Z",
+            "fileName": "c:\\Workspace\\CILReports\\src\\main\\java\\cil\\web\\jasper\\service\\cobros\\impl\\JasperCobrosServiceImpl.java",
+            "fileType": ".java",
+            "linesAdded": 393,
             "linesRemoved": 0,
             "projectName": "CILReports (Workspace)",
             "content": {
