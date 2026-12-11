@@ -63,7 +63,7 @@
       "averageChangeSize": 11
     },
     "CILApp": {
-      "totalLinesAdded": 41,
+      "totalLinesAdded": 418,
       "totalLinesRemoved": 0,
       "totalActiveTime": 0,
       "files": {
@@ -81,6 +81,22 @@
             },
             "duration": 0,
             "language": "txt"
+          }
+        ],
+        "c:\\CilAPPP\\CILApp\\src\\cil\\modulos\\cobros\\BatchServer\\XmlToCobrosServiceImpl.java": [
+          {
+            "timestamp": "2026-12-11T13:06:19.461Z",
+            "fileName": "c:\\CilAPPP\\CILApp\\src\\cil\\modulos\\cobros\\BatchServer\\XmlToCobrosServiceImpl.java",
+            "fileType": ".java",
+            "linesAdded": 377,
+            "linesRemoved": 0,
+            "projectName": "CILApp",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "java"
           }
         ]
       },
