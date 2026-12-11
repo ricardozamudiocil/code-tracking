@@ -93,9 +93,9 @@
       "averageChangeSize": 11
     },
     "CILApp": {
-      "totalLinesAdded": 450,
+      "totalLinesAdded": 452,
       "totalLinesRemoved": 0,
-      "totalActiveTime": 4,
+      "totalActiveTime": 6,
       "files": {
         "c:\\Desarrollos\\2026\\Migracion Jasper\\Cobros\\PREVIEWS\\_resultados.txt": [
           {
@@ -182,6 +182,20 @@
               "removed": []
             },
             "duration": 0,
+            "language": "java"
+          },
+          {
+            "timestamp": "2026-12-11T13:50:29.784Z",
+            "fileName": "c:\\CilAPPP\\CILApp\\src\\cil\\modulos\\cobros\\BatchServer\\XmlToCobrosServiceImpl.java",
+            "fileType": ".java",
+            "linesAdded": 2,
+            "linesRemoved": 0,
+            "projectName": "CILApp",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 2,
             "language": "java"
           }
         ]
