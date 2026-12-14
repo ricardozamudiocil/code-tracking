@@ -2,7 +2,7 @@
   "date": "2026-12-14",
   "projects": {
     "CILReports (Workspace)": {
-      "totalLinesAdded": 1692,
+      "totalLinesAdded": 1750,
       "totalLinesRemoved": 7,
       "totalActiveTime": 10,
       "files": {
@@ -209,6 +209,22 @@
               "removed": []
             },
             "duration": 2,
+            "language": "sql"
+          }
+        ],
+        "c:\\Desarrollos\\2026\\Migracion Jasper\\Cobros\\RV__Cartas_en_Jasper\\Ejemplos\\CASOS_faltan_6.sql": [
+          {
+            "timestamp": "2026-12-14T16:52:58.799Z",
+            "fileName": "c:\\Desarrollos\\2026\\Migracion Jasper\\Cobros\\RV__Cartas_en_Jasper\\Ejemplos\\CASOS_faltan_6.sql",
+            "fileType": ".sql",
+            "linesAdded": 58,
+            "linesRemoved": 0,
+            "projectName": "CILReports (Workspace)",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
             "language": "sql"
           }
         ]
