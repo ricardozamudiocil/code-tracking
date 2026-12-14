@@ -4,15 +4,15 @@
 
 | Stat                   | Value                                                             |
 | ---------------------- | ----------------------------------------------------------------- |
-| **Lines Added** (➕)   | 1758                                          |
+| **Lines Added** (➕)   | 1762                                          |
 | **Lines Removed** (➖) | 7                                        |
-| **Net Change** (↕)    | 1751                |
+| **Net Change** (↕)    | 1755                |
 | **Active Time** (⌚)   | 12 minutes |
 
 
 ## Modified Files
 - **SETUP_cobros_PT_pruexp.sql** (+1392, -0)
-- **JasperCobrosServiceImpl.java** (+48, -0)
+- **JasperCobrosServiceImpl.java** (+52, -0)
 - **GlobalExceptionHandler.java** (+16, -0)
 - **CASOS_reales_41_cartas.sql** (+146, -7)
 - **DIAG_variante_FCBR.sql** (+96, -0)
@@ -27,7 +27,7 @@
 pie showData
 title Lines changed by file type
 ".sql" : 1699
-".java" : 66
+".java" : 70
 ```
 
 ### By Hour (Estimated Activity Count)
@@ -40,7 +40,8 @@ title Coding activity by hour (count of changes)
 "14h" : 2
 "17h" : 7
 "18h" : 3
+"19h" : 1
 ```
 
 
-> **Last Updated:** 12/14/2026, 6:33:20 PM
+> **Last Updated:** 12/14/2026, 7:28:20 PM
