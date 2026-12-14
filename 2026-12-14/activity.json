@@ -2,9 +2,9 @@
   "date": "2026-12-14",
   "projects": {
     "CILReports (Workspace)": {
-      "totalLinesAdded": 1450,
-      "totalLinesRemoved": 0,
-      "totalActiveTime": 5,
+      "totalLinesAdded": 1692,
+      "totalLinesRemoved": 3,
+      "totalActiveTime": 10,
       "files": {
         "c:\\Desarrollos\\2026\\Migracion Jasper\\Cobros\\RV__Cartas_en_Jasper\\Ejemplos\\SETUP_cobros_PT_pruexp.sql": [
           {
@@ -122,6 +122,80 @@
             },
             "duration": 0,
             "language": "java"
+          }
+        ],
+        "c:\\Desarrollos\\2026\\Migracion Jasper\\Cobros\\RV__Cartas_en_Jasper\\Ejemplos\\CASOS_reales_41_cartas.sql": [
+          {
+            "timestamp": "2026-12-14T16:14:41.446Z",
+            "fileName": "c:\\Desarrollos\\2026\\Migracion Jasper\\Cobros\\RV__Cartas_en_Jasper\\Ejemplos\\CASOS_reales_41_cartas.sql",
+            "fileType": ".sql",
+            "linesAdded": 143,
+            "linesRemoved": 0,
+            "projectName": "CILReports (Workspace)",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-14T16:14:47.909Z",
+            "fileName": "c:\\Desarrollos\\2026\\Migracion Jasper\\Cobros\\RV__Cartas_en_Jasper\\Ejemplos\\CASOS_reales_41_cartas.sql",
+            "fileType": ".sql",
+            "linesAdded": 0,
+            "linesRemoved": 3,
+            "projectName": "CILReports (Workspace)",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-14T16:15:00.870Z",
+            "fileName": "c:\\Desarrollos\\2026\\Migracion Jasper\\Cobros\\RV__Cartas_en_Jasper\\Ejemplos\\CASOS_reales_41_cartas.sql",
+            "fileType": ".sql",
+            "linesAdded": 2,
+            "linesRemoved": 0,
+            "projectName": "CILReports (Workspace)",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-14T16:15:09.779Z",
+            "fileName": "c:\\Desarrollos\\2026\\Migracion Jasper\\Cobros\\RV__Cartas_en_Jasper\\Ejemplos\\CASOS_reales_41_cartas.sql",
+            "fileType": ".sql",
+            "linesAdded": 1,
+            "linesRemoved": 0,
+            "projectName": "CILReports (Workspace)",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "sql"
+          }
+        ],
+        "c:\\Desarrollos\\2026\\Migracion Jasper\\Cobros\\RV__Cartas_en_Jasper\\Ejemplos\\DIAG_variante_FCBR.sql": [
+          {
+            "timestamp": "2026-12-14T16:17:09.136Z",
+            "fileName": "c:\\Desarrollos\\2026\\Migracion Jasper\\Cobros\\RV__Cartas_en_Jasper\\Ejemplos\\DIAG_variante_FCBR.sql",
+            "fileType": ".sql",
+            "linesAdded": 96,
+            "linesRemoved": 0,
+            "projectName": "CILReports (Workspace)",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 2,
+            "language": "sql"
           }
         ]
       },

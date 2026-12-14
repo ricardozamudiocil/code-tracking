@@ -4,16 +4,18 @@
 
 | Stat                   | Value                                                             |
 | ---------------------- | ----------------------------------------------------------------- |
-| **Lines Added** (➕)   | 1450                                          |
-| **Lines Removed** (➖) | 0                                        |
-| **Net Change** (↕)    | 1450                |
-| **Active Time** (⌚)   | 5 minutes |
+| **Lines Added** (➕)   | 1692                                          |
+| **Lines Removed** (➖) | 3                                        |
+| **Net Change** (↕)    | 1689                |
+| **Active Time** (⌚)   | 10 minutes |
 
 
 ## Modified Files
 - **SETUP_cobros_PT_pruexp.sql** (+1392, -0)
 - **JasperCobrosServiceImpl.java** (+42, -0)
 - **GlobalExceptionHandler.java** (+16, -0)
+- **CASOS_reales_41_cartas.sql** (+146, -3)
+- **DIAG_variante_FCBR.sql** (+96, -0)
 
 ## Visualizations
 
@@ -22,7 +24,7 @@
 ```mermaid
 pie showData
 title Lines changed by file type
-".sql" : 1392
+".sql" : 1637
 ".java" : 58
 ```
 
@@ -34,7 +36,8 @@ title Coding activity by hour (count of changes)
 "12h" : 2
 "13h" : 4
 "14h" : 2
+"17h" : 5
 ```
 
 
-> **Last Updated:** 12/14/2026, 2:08:19 PM
+> **Last Updated:** 12/14/2026, 5:18:20 PM
