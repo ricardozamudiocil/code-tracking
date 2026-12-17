@@ -33,6 +33,53 @@
         "c:\\Workspace\\CILWebCustomerComunicationFront\\src\\main\\src\\app\\components\\home\\home.component.ts"
       ],
       "averageChangeSize": 596
+    },
+    "InformesDocPath": {
+      "totalLinesAdded": 1459,
+      "totalLinesRemoved": 0,
+      "totalActiveTime": 2,
+      "files": {
+        "c:\\Desarrollos\\2026\\Migracion Jasper\\Cobros\\RV__Cartas_en_Jasper\\Ejemplos\\SETUP_cobros_PT_pruexp.sql": [
+          {
+            "timestamp": "2026-12-17T08:36:38.377Z",
+            "fileName": "c:\\Desarrollos\\2026\\Migracion Jasper\\Cobros\\RV__Cartas_en_Jasper\\Ejemplos\\SETUP_cobros_PT_pruexp.sql",
+            "fileType": ".sql",
+            "linesAdded": 1396,
+            "linesRemoved": 0,
+            "projectName": "InformesDocPath",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-17T08:37:52.365Z",
+            "fileName": "c:\\Desarrollos\\2026\\Migracion Jasper\\Cobros\\RV__Cartas_en_Jasper\\Ejemplos\\SETUP_cobros_PT_pruexp.sql",
+            "fileType": ".sql",
+            "linesAdded": 63,
+            "linesRemoved": 0,
+            "projectName": "InformesDocPath",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 2,
+            "language": "sql"
+          }
+        ]
+      },
+      "languageStats": {
+        "sql": 2
+      },
+      "changeFrequency": {
+        "9": 2
+      },
+      "topFiles": [
+        "c:\\Desarrollos\\2026\\Migracion Jasper\\Cobros\\RV__Cartas_en_Jasper\\Ejemplos\\SETUP_cobros_PT_pruexp.sql"
+      ],
+      "averageChangeSize": 729.5
     }
   },
   "totalActiveTime": 0,
