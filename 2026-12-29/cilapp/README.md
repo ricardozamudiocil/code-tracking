@@ -4,9 +4,9 @@
 
 | Stat                   | Value                                                             |
 | ---------------------- | ----------------------------------------------------------------- |
-| **Lines Added** (➕)   | 3300                                          |
+| **Lines Added** (➕)   | 4237                                          |
 | **Lines Removed** (➖) | 0                                        |
-| **Net Change** (↕)    | 3300                |
+| **Net Change** (↕)    | 4237                |
 | **Active Time** (⌚)   | 2 minutes |
 
 
@@ -15,6 +15,7 @@
 - **MascSmsService.java** (+1033, -0)
 - **launch.json** (+1430, -0)
 - **_resultados.txt** (+45, -0)
+- **ProcMonitorioToMASC.java** (+937, -0)
 
 ## Visualizations
 
@@ -23,7 +24,7 @@
 ```mermaid
 pie showData
 title Lines changed by file type
-".java" : 1825
+".java" : 2762
 ".json" : 1430
 ".txt" : 45
 ```
@@ -34,8 +35,8 @@ title Lines changed by file type
 pie showData
 title Coding activity by hour (count of changes)
 "12h" : 2
-"14h" : 2
+"14h" : 3
 ```
 
 
-> **Last Updated:** 12/29/2026, 2:45:24 PM
+> **Last Updated:** 12/29/2026, 3:00:55 PM
